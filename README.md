@@ -1299,10 +1299,6 @@
           <a href="tel:+917004428520" class="btn btn-outline btn-sm js-tel-link" style="flex: 1;">Call Now</a>
           <a href="https://wa.me/917004428520" target="_blank" rel="noopener" class="btn btn-outline btn-sm js-wa-link" style="flex: 1; border-color: var(--border-cyan); color: var(--cyan);">WhatsApp</a>
         </div>
-        <div style="display: flex; gap: 10px; margin-top: 10px;">
-          <a href="tel:+919876543210" class="btn btn-outline btn-sm js-tel-link" style="flex: 1;">Call Now</a>
-          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-outline btn-sm js-wa-link" style="flex: 1; border-color: var(--border-cyan); color: var(--cyan);">WhatsApp</a>
-        </div>
       </form>
     </div>
   </aside>
